@@ -1,0 +1,118 @@
+
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Student Registration Form</title>
+</head>
+
+<body bgcolor="white" text="black">
+
+    <center>
+
+        <h1>
+            <font color="navy">
+                Student Registration Form
+            </font>
+        </h1>
+
+        <h3><i>Please Enter Your Details</i></h3>
+
+    </center>
+
+    <form>
+
+        <label for="name"><b>Full Name:</b></label>
+        <input type="text" id="name" name="name"
+               placeholder="Enter your name">
+        <br><br>
+
+        <label for="email"><b>Email Address:</b></label>
+        <input type="email" id="email" name="email"
+               placeholder="Enter your email">
+        <br><br>
+
+        <label for="phone"><b>Phone Number:</b></label>
+        <input type="tel" id="phone" name="phone"
+               placeholder="Enter phone number">
+        <br><br>
+
+        <label for="dob"><b>Date of Birth:</b></label>
+        <input type="date" id="dob" name="dob">
+        <br><br>
+
+        <b>Gender:</b>
+
+        <input type="radio" id="male"
+               name="gender" value="Male">
+        <label for="male">Male</label>
+
+        <input type="radio" id="female"
+               name="gender" value="Female">
+        <label for="female">Female</label>
+
+        <input type="radio" id="other"
+               name="gender" value="Other">
+        <label for="other">Other</label>
+
+        <br><br>
+
+        <label for="course"><b>Select Course:</b></label>
+
+        <select id="course" name="course">
+            <option value="">Choose a course</option>
+            <option value="CSE">Computer Science</option>
+            <option value="AIML">Artificial Intelligence</option>
+            <option value="DS">Data Science</option>
+            <option value="IT">Information Technology</option>
+        </select>
+
+        <br><br>
+
+        <input type="submit" value="Submit">
+
+    </form>
+
+    <br>
+
+    <center>
+
+        <h2>
+            <font color="navy">
+                Registered Students
+            </font>
+        </h2>
+
+        <table border="1" cellpadding="10">
+
+            <tr bgcolor="lightgrey">
+                <th>Student Name</th>
+                <th>Roll Number</th>
+                <th>Course</th>
+            </tr>
+
+            <tr>
+                <td>Rahul Sharma</td>
+                <td>101</td>
+                <td>Computer Science</td>
+            </tr>
+
+            <tr>
+                <td>Priya Verma</td>
+                <td>102</td>
+                <td>Artificial Intelligence</td>
+            </tr>
+
+            <tr>
+                <td>Aman Singh</td>
+                <td>103</td>
+                <td>Data Science</td>
+            </tr>
+
+        </table>
+
+    </center>
+
+</body>
+</html>
+
